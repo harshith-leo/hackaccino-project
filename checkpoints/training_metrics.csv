@@ -1,0 +1,6 @@
+epoch,train_loss,val_loss,train_miou,val_miou,train_acc,val_acc,checkpoint
+1,1.304023,1.136372,0.376163,0.42929,0.723704,0.777276,checkpoints\segformer_efficientnet_b0_epoch_001.pth
+2,1.086177,0.983037,0.44578,0.473042,0.781445,0.807383,checkpoints\segformer_efficientnet_b0_epoch_002.pth
+3,1.003371,0.939554,0.476416,0.499166,0.800726,0.811733,checkpoints\segformer_efficientnet_b0_epoch_003.pth
+4,0.946953,0.904132,0.500531,0.515395,0.813502,0.82125,checkpoints\segformer_efficientnet_b0_epoch_004.pth
+5,0.905809,0.858406,0.5191,0.530848,0.822231,0.831873,checkpoints\segformer_efficientnet_b0_epoch_005.pth
